@@ -139,7 +139,7 @@ class OpenSSLConan(ConanFile):
             if self.conf.get("user.openssl:windows_use_jom", False):
                 self.tool_requires("jom/[*]")
             if not self.options.no_asm and self.settings.arch in ["x86", "x86_64"]:
-                self.tool_requires("nasm/2.16.01")
+                self.tool_requires("nasm/3.01")
             if self._use_nmake:
                 self.tool_requires("strawberryperl/5.32.1.1")
             else:
