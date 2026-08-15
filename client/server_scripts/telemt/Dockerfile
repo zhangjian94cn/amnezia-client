@@ -2,7 +2,7 @@
 # Debian-based image with Telemt binary (shell + jq for Amnezia configure scripts).
 # Binary from https://github.com/telemt/telemt releases (same pattern as upstream Dockerfile minimal stage).
 
-FROM debian:12-slim
+FROM debian:13-slim
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
