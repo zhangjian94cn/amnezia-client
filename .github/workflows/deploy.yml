@@ -14,7 +14,7 @@ jobs:
     outputs:
       recipes_changed: ${{ steps.filter.outputs.recipes }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dorny/paths-filter@v3
         id: filter
         with:
@@ -33,7 +33,7 @@ jobs:
     if: needs.Detect-Changes.outputs.recipes_changed == 'true'
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -109,7 +109,7 @@ jobs:
       run: sudo apt-get install libxkbcommon-x11-0 libsecret-1-dev
 
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -142,7 +142,7 @@ jobs:
     if: needs.Detect-Changes.outputs.recipes_changed == 'true'
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -189,7 +189,7 @@ jobs:
 
     steps:
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -276,7 +276,7 @@ jobs:
     runs-on: ${{ matrix.os || 'macos-latest' }}
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -326,7 +326,7 @@ jobs:
 
     steps:
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -424,7 +424,7 @@ jobs:
     runs-on: ${{ matrix.os || 'macos-latest' }}
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -474,7 +474,7 @@ jobs:
 
     steps:
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -566,7 +566,7 @@ jobs:
     runs-on: ${{ matrix.os || 'macos-latest' }}
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -621,7 +621,7 @@ jobs:
 
     steps:
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -695,7 +695,7 @@ jobs:
       NDK_VERSION: 27.0.11718014
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         submodules: 'true'
         fetch-depth: 10
@@ -787,7 +787,7 @@ jobs:
 
     steps:
     - name: 'Get sources'
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         submodules: 'true'
 
