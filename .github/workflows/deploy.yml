@@ -38,7 +38,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
 
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -98,7 +98,7 @@ jobs:
         extra: '--base ${{ env.QT_MIRROR }}'
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
       
@@ -147,7 +147,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
     
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -231,7 +231,7 @@ jobs:
         echo "WIX_BIN_DIR=$wixBinDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -281,7 +281,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
     
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -384,7 +384,7 @@ jobs:
         extra: '--external 7z --base ${{ env.QT_MIRROR }}'
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -429,7 +429,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
     
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -519,7 +519,7 @@ jobs:
         extra: '--base ${{ env.QT_MIRROR }}'
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -571,7 +571,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
     
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -664,7 +664,7 @@ jobs:
           gomobile init
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -700,7 +700,7 @@ jobs:
         submodules: 'true'
         fetch-depth: 10
     
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
@@ -863,7 +863,7 @@ jobs:
         packages: "platforms;${{ env.ANDROID_PLATFORM }} ndk;${{ env.NDK_VERSION }}"
 
     - name: 'Setup python'
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: 3.14
 
