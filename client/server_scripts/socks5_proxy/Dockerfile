@@ -1,4 +1,4 @@
-FROM 3proxy/3proxy:0.9.5
+FROM 3proxy/3proxy:0.9.8
 
 LABEL maintainer="AmneziaVPN" 
 
