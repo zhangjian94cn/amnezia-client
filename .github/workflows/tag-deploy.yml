@@ -26,7 +26,7 @@ jobs:
 
     steps:
     - name: 'Install desktop Qt'
-      uses: jurplel/install-qt-action@v3
+      uses: jurplel/install-qt-action@v4.3.1
       with:
         version: ${{ env.QT_VERSION }}
         host: 'linux'
@@ -39,7 +39,7 @@ jobs:
         extra: '--external 7z'
 
     - name: 'Install android Qt x86_64'
-      uses: jurplel/install-qt-action@v3
+      uses: jurplel/install-qt-action@v4.3.1
       with:
         version: ${{ env.QT_VERSION }}
         host: 'linux'
@@ -52,7 +52,7 @@ jobs:
         extra: '--external 7z'
 
     - name: 'Install android Qt x86'
-      uses: jurplel/install-qt-action@v3
+      uses: jurplel/install-qt-action@v4.3.1
       with:
         version: ${{ env.QT_VERSION }}
         host: 'linux'
@@ -65,7 +65,7 @@ jobs:
         extra: '--external 7z'
 
     - name: 'Install android Qt arm_v7'
-      uses: jurplel/install-qt-action@v3
+      uses: jurplel/install-qt-action@v4.3.1
       with:
         version: ${{ env.QT_VERSION }}
         host: 'linux'
@@ -78,7 +78,7 @@ jobs:
         extra: '--external 7z'
 
     - name: 'Install android Qt arm_v8'
-      uses: jurplel/install-qt-action@v3
+      uses: jurplel/install-qt-action@v4.3.1
       with:
         version: ${{ env.QT_VERSION }}
         host: 'linux'
