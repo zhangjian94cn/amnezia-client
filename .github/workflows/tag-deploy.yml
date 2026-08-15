@@ -91,7 +91,7 @@ jobs:
         extra: '--external 7z'
 
     - name: 'Get sources'
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
       with:
         path: main
         submodules: 'true'
@@ -102,7 +102,7 @@ jobs:
         mkdir keystore
 
     - name: 'Getting keystore'
-      uses: actions/checkout@v3  
+      uses: actions/checkout@v7  
       with:
         repository: amnezia-vpn/amnezia-android-certificates
         ssh-key: ${{ secrets.ANDROID_CERTS_SSH_PRIVATE_KEY }}
