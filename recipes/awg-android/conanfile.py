@@ -20,7 +20,7 @@ class AwgAndroid(ConanFile):
         cmake_layout(self)
 
     def build_requirements(self):
-        self.tool_requires("cmake/[>=3.4.1 <4]")
+        self.tool_requires("cmake/[<5]")
 
     def validate(self):
         if self.settings.os != "Android":
